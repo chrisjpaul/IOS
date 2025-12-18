@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Inter-Regular.ttf">
+            <string>Inter-Regular</string>
+        </array>
+        <array key="Inter-SemiBold.ttf">
+            <string>Inter-SemiBold</string>
+        </array>
+        <array key="Roboto-Bold.ttf">
+            <string>Roboto-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="AllCampaignCell" rowHeight="541" id="KGk-i7-Jjw" customClass="AllCampaignCell" customModule="Nexter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="541"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="541"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Pzi-2B-DwL" customClass="SGView" customModule="Nexter" customModuleProvider="target">
+                        <rect key="frame" x="15" y="5" width="290" height="531"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="image" translatesAutoresizingMaskIntoConstraints="NO" id="wWA-Pf-G14">
+                                <rect key="frame" x="10" y="10" width="270" height="200"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="200" id="Gh4-WI-3fV"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="10"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Gift gFood to 600 Poor Families" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZsM-tL-Yjy">
+                                <rect key="frame" x="10" y="215" width="270" height="25"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="OQS-o5-47w"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="20"/>
+                                <color key="textColor" name="DarkBlue"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="By:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Icl-S0-a2X">
+                                <rect key="frame" x="10.000000000000002" y="242" width="23.666666666666671" height="18.666666666666686"/>
+                                <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="16"/>
+                                <color key="textColor" name="DarkGray"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="George" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yfR-Ti-daC">
+                                <rect key="frame" x="35.666666666666671" y="242" width="52.666666666666671" height="18.666666666666686"/>
+                                <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="16"/>
+                                <color key="textColor" name="DarkBlue"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$15,000 goal" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vx6-AS-IIE">
+                                <rect key="frame" x="210.33333333333334" y="245" width="69.666666666666657" height="18"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="18" id="sN8-Ld-1sr"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="12"/>
+                                <color key="textColor" name="DarkBlue"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="zFe-Rw-7I1">
+                                <rect key="frame" x="145" y="268" width="135" height="10"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="135" id="2EL-Ew-tDo"/>
+                                    <constraint firstAttribute="height" constant="10" id="Tkx-Qg-J9b"/>
+                                </constraints>
+                            </progressView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Due to Covid-19 shutting down my bakery, my family has been struggling to make ends meet.Then some ....Read more" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="5" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bsy-eA-dUG">
+                                <rect key="frame" x="10" y="283" width="270" height="74.666666666666686"/>
+                                <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="16"/>
+                                <color key="textColor" name="DarkGray"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="6DE-CN-GLN">
+                                <rect key="frame" x="8" y="473" width="274" height="50"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gHY-qJ-RXm">
+                                        <rect key="frame" x="0.0" y="0.0" width="274" height="50"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Rkk-ki-3ue">
+                                                <rect key="frame" x="5" y="5" width="264" height="40"/>
+                                                <subviews>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BKE-lg-qZ6" customClass="SGButton" customModule="Nexter" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="0.0" width="128" height="40"/>
+                                                        <color key="backgroundColor" name="greenColor"/>
+                                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                        <state key="normal" title="Edit">
+                                                            <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        </state>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="corner_Radius">
+                                                                <real key="value" value="10"/>
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qHs-wE-w2y" customClass="SGButton" customModule="Nexter" customModuleProvider="target">
+                                                        <rect key="frame" x="136" y="0.0" width="128" height="40"/>
+                                                        <color key="backgroundColor" name="LightBlue"/>
+                                                        <fontDescription key="fontDescription" name="Roboto-Bold" family="Roboto" pointSize="15"/>
+                                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                        <state key="normal" title="Delete">
+                                                            <color key="titleColor" name="greenColor"/>
+                                                        </state>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="corner_Radius">
+                                                                <real key="value" value="10"/>
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="bottom" secondItem="Rkk-ki-3ue" secondAttribute="bottom" constant="5" id="EtK-Hq-GRX"/>
+                                            <constraint firstAttribute="trailing" secondItem="Rkk-ki-3ue" secondAttribute="trailing" constant="5" id="YSa-Tz-Z4O"/>
+                                            <constraint firstItem="Rkk-ki-3ue" firstAttribute="top" secondItem="gHY-qJ-RXm" secondAttribute="top" constant="5" id="ZHK-s4-Af6"/>
+                                            <constraint firstItem="Rkk-ki-3ue" firstAttribute="leading" secondItem="gHY-qJ-RXm" secondAttribute="leading" constant="5" id="egJ-b8-6Jo"/>
+                                            <constraint firstAttribute="height" constant="50" id="vkn-Ja-WdK"/>
+                                        </constraints>
+                                    </view>
+                                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Campaign not publish yet waiting for admin approval" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="5" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="F7t-vX-pGE">
+                                        <rect key="frame" x="0.0" y="50" width="274" height="0.0"/>
+                                        <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="14"/>
+                                        <color key="textColor" systemColor="systemRedColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="HrG-gQ-iVq">
+                                <rect key="frame" x="255" y="10" width="30" height="30"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="HrG-gQ-iVq" secondAttribute="height" multiplier="1:1" id="GAe-G7-THn"/>
+                                    <constraint firstAttribute="height" constant="30" id="xJa-mH-XCP"/>
+                                </constraints>
+                                <inset key="imageEdgeInsets" minX="3" minY="3" maxX="3" maxY="3"/>
+                                <state key="normal" image="ic_report"/>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="ZsM-tL-Yjy" firstAttribute="top" secondItem="wWA-Pf-G14" secondAttribute="bottom" constant="5" id="0Tx-Lb-gAi"/>
+                            <constraint firstItem="Icl-S0-a2X" firstAttribute="leading" secondItem="ZsM-tL-Yjy" secondAttribute="leading" id="5tf-vb-QuH"/>
+                            <constraint firstItem="6DE-CN-GLN" firstAttribute="top" relation="greaterThanOrEqual" secondItem="bsy-eA-dUG" secondAttribute="bottom" constant="8" id="D6f-I1-pUv"/>
+                            <constraint firstItem="Icl-S0-a2X" firstAttribute="top" secondItem="ZsM-tL-Yjy" secondAttribute="bottom" constant="2" id="D7Q-iF-bWI"/>
+                            <constraint firstAttribute="trailing" secondItem="bsy-eA-dUG" secondAttribute="trailing" constant="10" id="EMl-vM-bFH"/>
+                            <constraint firstAttribute="trailing" secondItem="ZsM-tL-Yjy" secondAttribute="trailing" constant="10" id="FRa-Am-CMi"/>
+                            <constraint firstItem="zFe-Rw-7I1" firstAttribute="trailing" secondItem="vx6-AS-IIE" secondAttribute="trailing" id="G6w-kV-Tcz"/>
+                            <constraint firstItem="zFe-Rw-7I1" firstAttribute="top" secondItem="vx6-AS-IIE" secondAttribute="bottom" constant="5" id="OQV-in-FRF"/>
+                            <constraint firstItem="yfR-Ti-daC" firstAttribute="centerY" secondItem="Icl-S0-a2X" secondAttribute="centerY" id="P1Y-tD-MU9"/>
+                            <constraint firstItem="wWA-Pf-G14" firstAttribute="leading" secondItem="Pzi-2B-DwL" secondAttribute="leading" constant="10" id="Rzc-hE-3NN"/>
+                            <constraint firstAttribute="trailing" secondItem="wWA-Pf-G14" secondAttribute="trailing" constant="10" id="Sbo-k0-4y5"/>
+                            <constraint firstItem="bsy-eA-dUG" firstAttribute="leading" secondItem="Pzi-2B-DwL" secondAttribute="leading" constant="10" id="TF7-rW-Pmj"/>
+                            <constraint firstItem="bsy-eA-dUG" firstAttribute="top" secondItem="zFe-Rw-7I1" secondAttribute="bottom" constant="5" id="UVE-kw-ohn"/>
+                            <constraint firstItem="yfR-Ti-daC" firstAttribute="leading" secondItem="Icl-S0-a2X" secondAttribute="trailing" constant="2" id="V2W-ay-dTT"/>
+                            <constraint firstAttribute="trailing" secondItem="6DE-CN-GLN" secondAttribute="trailing" constant="8" id="eWh-kK-Pwq"/>
+                            <constraint firstAttribute="trailing" secondItem="HrG-gQ-iVq" secondAttribute="trailing" constant="5" id="g1S-Gk-Ebw"/>
+                            <constraint firstItem="ZsM-tL-Yjy" firstAttribute="leading" secondItem="wWA-Pf-G14" secondAttribute="leading" id="i8p-ag-sIp"/>
+                            <constraint firstAttribute="trailing" secondItem="vx6-AS-IIE" secondAttribute="trailing" constant="10" id="jDe-Mi-Mjn"/>
+                            <constraint firstItem="wWA-Pf-G14" firstAttribute="top" secondItem="Pzi-2B-DwL" secondAttribute="top" constant="10" id="jqP-wX-uXj"/>
+                            <constraint firstAttribute="bottom" secondItem="6DE-CN-GLN" secondAttribute="bottom" constant="8" id="m1L-y2-8pW"/>
+                            <constraint firstItem="vx6-AS-IIE" firstAttribute="top" secondItem="ZsM-tL-Yjy" secondAttribute="bottom" constant="5" id="tPv-sT-P20"/>
+                            <constraint firstItem="HrG-gQ-iVq" firstAttribute="top" secondItem="Pzi-2B-DwL" secondAttribute="top" constant="10" id="ttB-rt-oSC"/>
+                            <constraint firstItem="6DE-CN-GLN" firstAttribute="leading" secondItem="Pzi-2B-DwL" secondAttribute="leading" constant="8" id="ydN-T9-USR"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="15"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="showShadow" value="YES"/>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadow_Color">
+                                <color key="value" name="DarkBlue"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="dashColor">
+                                <color key="value" name="DarkBlue"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="dashLength">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isHorizontal" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="Pzi-2B-DwL" secondAttribute="trailing" constant="15" id="Is9-ZX-rpI"/>
+                    <constraint firstItem="Pzi-2B-DwL" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="mw5-Ws-RVd"/>
+                    <constraint firstItem="Pzi-2B-DwL" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="peY-yL-yFO"/>
+                    <constraint firstAttribute="bottom" secondItem="Pzi-2B-DwL" secondAttribute="bottom" constant="5" id="vqv-CJ-bU9"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="btnReportCampaign" destination="HrG-gQ-iVq" id="Lfd-Km-dAK"/>
+                <outlet property="byLbl" destination="yfR-Ti-daC" id="w3a-gM-W0d"/>
+                <outlet property="covidLbl" destination="bsy-eA-dUG" id="Qvy-Ep-Uyp"/>
+                <outlet property="deleteBtn" destination="qHs-wE-w2y" id="Jho-vb-Hys"/>
+                <outlet property="editBtn" destination="BKE-lg-qZ6" id="j16-mX-M69"/>
+                <outlet property="foodLbl" destination="ZsM-tL-Yjy" id="EXb-RI-Rfb"/>
+                <outlet property="goalLbl" destination="vx6-AS-IIE" id="cbM-ZL-ZS6"/>
+                <outlet property="lblCampaignNotPublish" destination="F7t-vX-pGE" id="quo-XM-32u"/>
+                <outlet property="proImg" destination="wWA-Pf-G14" id="7EU-wN-wi1"/>
+                <outlet property="progressView" destination="zFe-Rw-7I1" id="2xF-aF-njU"/>
+                <outlet property="viewBtn" destination="gHY-qJ-RXm" id="5bp-Sa-6IW"/>
+                <outlet property="viewBtnHeight" destination="vkn-Ja-WdK" id="ov2-pi-P6n"/>
+            </connections>
+            <point key="canvasLocation" x="-23.076923076923077" y="197.27488151658767"/>
+        </tableViewCell>
+    </objects>
+    <designables>
+        <designable name="BKE-lg-qZ6">
+            <size key="intrinsicContentSize" width="30" height="30"/>
+        </designable>
+        <designable name="qHs-wE-w2y">
+            <size key="intrinsicContentSize" width="43" height="30"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="ic_report" width="64" height="64"/>
+        <image name="image" width="180" height="180"/>
+        <namedColor name="DarkBlue">
+            <color red="0.17647058823529413" green="0.52549019607843139" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DarkGray">
+            <color red="0.27500000596046448" green="0.27500000596046448" blue="0.27500000596046448" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="LightBlue">
+            <color red="0.91399997472763062" green="0.93699997663497925" blue="0.97600001096725464" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="greenColor">
+            <color red="0.32899999618530273" green="0.71799999475479126" blue="0.70599997043609619" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.23137254901960785" blue="0.18823529411764706" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

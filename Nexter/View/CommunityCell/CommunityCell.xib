@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Inter-Regular.ttf">
+            <string>Inter-Regular</string>
+        </array>
+        <array key="Inter-SemiBold.ttf">
+            <string>Inter-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="CommunityCell" rowHeight="405" id="KGk-i7-Jjw" customClass="CommunityCell" customModule="Nexter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="405"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="405"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gmF-of-I8i" customClass="SGView" customModule="Nexter" customModuleProvider="target">
+                        <rect key="frame" x="15" y="5" width="290" height="395"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="image" translatesAutoresizingMaskIntoConstraints="NO" id="i8N-yh-l0u">
+                                <rect key="frame" x="10" y="12" width="270" height="200"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="200" id="BX4-vC-V94"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Trash Pickupg" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZFf-H7-HFE">
+                                <rect key="frame" x="10" y="227" width="275" height="33"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="33" id="hQF-hQ-0Dc"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="28"/>
+                                <color key="textColor" name="DarkBlue"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="5" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PXh-nH-5gn">
+                                <rect key="frame" x="10" y="265" width="270" height="85"/>
+                                <string key="text">Here's a great way to get involved in Los Angeles River protection and restoration efforts. We're so passionate about what we can do together and give back to our community in the best way possible.</string>
+                                <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="14"/>
+                                <color key="textColor" name="DarkGray"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="PXh-nH-5gn" secondAttribute="bottom" constant="20" id="6gd-kc-7Xt"/>
+                            <constraint firstAttribute="trailing" secondItem="PXh-nH-5gn" secondAttribute="trailing" constant="10" id="DCV-aw-8i0"/>
+                            <constraint firstItem="PXh-nH-5gn" firstAttribute="leading" secondItem="gmF-of-I8i" secondAttribute="leading" constant="10" id="DNn-Ix-cay"/>
+                            <constraint firstItem="i8N-yh-l0u" firstAttribute="top" secondItem="gmF-of-I8i" secondAttribute="top" constant="12" id="G1W-sb-YCY"/>
+                            <constraint firstItem="ZFf-H7-HFE" firstAttribute="leading" secondItem="i8N-yh-l0u" secondAttribute="leading" id="H5u-q0-ctn"/>
+                            <constraint firstAttribute="trailing" secondItem="ZFf-H7-HFE" secondAttribute="trailing" constant="5" id="VT0-xe-4Hf"/>
+                            <constraint firstItem="i8N-yh-l0u" firstAttribute="leading" secondItem="gmF-of-I8i" secondAttribute="leading" constant="10" id="Yfg-7l-eKv"/>
+                            <constraint firstItem="ZFf-H7-HFE" firstAttribute="top" secondItem="i8N-yh-l0u" secondAttribute="bottom" constant="15" id="eHd-RN-Lw5"/>
+                            <constraint firstAttribute="trailing" secondItem="i8N-yh-l0u" secondAttribute="trailing" constant="10" id="mcF-tn-18P"/>
+                            <constraint firstItem="PXh-nH-5gn" firstAttribute="top" secondItem="ZFf-H7-HFE" secondAttribute="bottom" constant="5" id="rHr-X1-FXl"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="15"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="showShadow" value="YES"/>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadow_Color">
+                                <color key="value" name="DarkBlue"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="dashColor">
+                                <color key="value" name="DarkBlue"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="dashLength">
+                                <real key="value" value="0.0"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isHorizontal" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="gmF-of-I8i" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="G1Z-eb-kTk"/>
+                    <constraint firstAttribute="bottom" secondItem="gmF-of-I8i" secondAttribute="bottom" constant="5" id="M2T-Q2-n5p"/>
+                    <constraint firstAttribute="trailing" secondItem="gmF-of-I8i" secondAttribute="trailing" constant="15" id="Xme-RR-nkN"/>
+                    <constraint firstItem="gmF-of-I8i" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="15" id="yMu-EA-ega"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="communityImg" destination="i8N-yh-l0u" id="gRW-vV-tei"/>
+                <outlet property="detailLbl" destination="PXh-nH-5gn" id="KpR-nm-RUZ"/>
+                <outlet property="titleLbl" destination="ZFf-H7-HFE" id="hCd-qF-c4x"/>
+            </connections>
+            <point key="canvasLocation" x="-35.384615384615387" y="104.14691943127961"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="image" width="180" height="180"/>
+        <namedColor name="DarkBlue">
+            <color red="0.18000000715255737" green="0.52899998426437378" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DarkGray">
+            <color red="0.27500000596046448" green="0.27500000596046448" blue="0.27500000596046448" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

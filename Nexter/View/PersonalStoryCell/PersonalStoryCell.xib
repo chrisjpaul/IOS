@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Inter-Regular.ttf">
+            <string>Inter-Regular</string>
+        </array>
+        <array key="Inter-SemiBold.ttf">
+            <string>Inter-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="PersonalStoryCell" rowHeight="174" id="KGk-i7-Jjw" customClass="PersonalStoryCell" customModule="Nexter" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="309" height="174"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="309" height="174"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="a9j-cT-zVz" customClass="SGView" customModule="Nexter" customModuleProvider="target">
+                        <rect key="frame" x="8" y="8" width="293" height="158"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_profile 1" translatesAutoresizingMaskIntoConstraints="NO" id="kr2-Sg-XIE" customClass="SGImageView" customModule="Nexter" customModuleProvider="target">
+                                <rect key="frame" x="10" y="10" width="50" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="h9T-Yd-G0G"/>
+                                    <constraint firstAttribute="width" constant="50" id="uns-TG-dKF"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="corner_Radius">
+                                        <real key="value" value="25"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="252" verticalHuggingPriority="251" text="Shauna" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jBb-7K-ZS9">
+                                <rect key="frame" x="70" y="9.9999999999999982" width="72.666666666666686" height="24.333333333333329"/>
+                                <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="20"/>
+                                <color key="textColor" name="DarkBlue"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1WK-Vy-l09">
+                                <rect key="frame" x="70" y="39.333333333333336" width="213" height="108.66666666666666"/>
+                                <string key="text">Due to Covid-19 shutting down my bakery, my family has been struggling to make ends meet. I don’t know anything else to put here but just enough text to fill up the box</string>
+                                <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" text="1 day ago" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="llk-oa-We4">
+                                <rect key="frame" x="228.66666666666666" y="15" width="54.333333333333343" height="14.666666666666664"/>
+                                <fontDescription key="fontDescription" name="Inter-Regular" family="Inter" pointSize="12"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="jBb-7K-ZS9" firstAttribute="top" secondItem="a9j-cT-zVz" secondAttribute="top" constant="10" id="4f9-CI-qcB"/>
+                            <constraint firstItem="llk-oa-We4" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="jBb-7K-ZS9" secondAttribute="trailing" constant="10" id="86E-AZ-k4h"/>
+                            <constraint firstItem="1WK-Vy-l09" firstAttribute="leading" secondItem="jBb-7K-ZS9" secondAttribute="leading" id="EHW-DA-nzJ"/>
+                            <constraint firstItem="kr2-Sg-XIE" firstAttribute="top" secondItem="a9j-cT-zVz" secondAttribute="top" constant="10" id="GAv-LH-URH"/>
+                            <constraint firstAttribute="trailing" secondItem="llk-oa-We4" secondAttribute="trailing" constant="10" id="J5O-JF-Vfn"/>
+                            <constraint firstItem="jBb-7K-ZS9" firstAttribute="leading" secondItem="kr2-Sg-XIE" secondAttribute="trailing" constant="10" id="VCr-vd-JYa"/>
+                            <constraint firstItem="llk-oa-We4" firstAttribute="centerY" secondItem="jBb-7K-ZS9" secondAttribute="centerY" id="aDz-yD-XLp"/>
+                            <constraint firstAttribute="bottom" secondItem="1WK-Vy-l09" secondAttribute="bottom" constant="10" id="uw1-Jg-sVO"/>
+                            <constraint firstAttribute="trailing" secondItem="1WK-Vy-l09" secondAttribute="trailing" constant="10" id="vnU-Yk-tYH"/>
+                            <constraint firstItem="1WK-Vy-l09" firstAttribute="top" secondItem="jBb-7K-ZS9" secondAttribute="bottom" constant="5" id="w3p-QQ-pze"/>
+                            <constraint firstItem="kr2-Sg-XIE" firstAttribute="leading" secondItem="a9j-cT-zVz" secondAttribute="leading" constant="10" id="xZy-ex-gNO"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="10"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="showShadow" value="YES"/>
+                            <userDefinedRuntimeAttribute type="color" keyPath="shadow_Color">
+                                <color key="value" name="DarkGray"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="a9j-cT-zVz" secondAttribute="bottom" constant="8" id="FMn-O3-tuj"/>
+                    <constraint firstItem="a9j-cT-zVz" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="8" id="VjD-Vh-tow"/>
+                    <constraint firstAttribute="trailing" secondItem="a9j-cT-zVz" secondAttribute="trailing" constant="8" id="k5r-ce-vOH"/>
+                    <constraint firstItem="a9j-cT-zVz" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="8" id="waJ-0c-pRR"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="desLbl" destination="1WK-Vy-l09" id="64f-Ow-9yv"/>
+                <outlet property="img" destination="kr2-Sg-XIE" id="Gwd-K6-LQk"/>
+                <outlet property="lblTime" destination="llk-oa-We4" id="4ny-ep-OQ1"/>
+                <outlet property="titleLbl" destination="jBb-7K-ZS9" id="pwj-yU-3Xa"/>
+            </connections>
+            <point key="canvasLocation" x="-28.46153846153846" y="66.824644549763036"/>
+        </tableViewCell>
+    </objects>
+    <designables>
+        <designable name="kr2-Sg-XIE">
+            <size key="intrinsicContentSize" width="360" height="360"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="ic_profile 1" width="360" height="360"/>
+        <namedColor name="DarkBlue">
+            <color red="0.17647058823529413" green="0.52549019607843139" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DarkGray">
+            <color red="0.27500000596046448" green="0.27500000596046448" blue="0.27500000596046448" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

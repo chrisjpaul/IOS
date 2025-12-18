@@ -1,0 +1,13 @@
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+
+# CocoaPods
+Pods/
+
+# macOS
+.DS_Store
+
+# Build artifacts
+build/

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21225" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21207"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Inter-SemiBold.ttf">
+            <string>Inter-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="PersonalStoryVC" customModule="Nexter" customModuleProvider="target">
+            <connections>
+                <outlet property="navTitleLbl" destination="Geg-R9-mCl" id="aSA-uk-Qpr"/>
+                <outlet property="tableView" destination="0Cj-I2-VWh" id="Lfo-Q3-2PN"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rbv-Ja-7au">
+                    <rect key="frame" x="10" y="47" width="40" height="40"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="40" id="H3g-f8-5d8"/>
+                        <constraint firstAttribute="width" constant="40" id="ctt-P8-xad"/>
+                    </constraints>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" image="ic_next"/>
+                    <connections>
+                        <action selector="backAction:" destination="-1" eventType="touchUpInside" id="lxF-83-aYz"/>
+                    </connections>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Personal Stories" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Geg-R9-mCl">
+                    <rect key="frame" x="10" y="107.00000000000001" width="284.66666666666669" height="43.666666666666671"/>
+                    <fontDescription key="fontDescription" name="Inter-SemiBold" family="Inter" pointSize="36"/>
+                    <color key="textColor" name="DarkBlue"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="0Cj-I2-VWh">
+                    <rect key="frame" x="0.0" y="150.66666666666669" width="390" height="693.33333333333326"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <connections>
+                        <outlet property="dataSource" destination="-1" id="SC9-iC-DnF"/>
+                        <outlet property="delegate" destination="-1" id="puv-A7-PQ6"/>
+                    </connections>
+                </tableView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="0Cj-I2-VWh" secondAttribute="bottom" id="0sH-wG-Wbb"/>
+                <constraint firstItem="0Cj-I2-VWh" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="4oy-Sh-QMe"/>
+                <constraint firstItem="rbv-Ja-7au" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="8Eh-zh-rK5"/>
+                <constraint firstItem="Geg-R9-mCl" firstAttribute="top" secondItem="rbv-Ja-7au" secondAttribute="bottom" constant="20" id="CKp-EN-Wrz"/>
+                <constraint firstItem="0Cj-I2-VWh" firstAttribute="top" secondItem="Geg-R9-mCl" secondAttribute="bottom" id="FCo-9X-6bw"/>
+                <constraint firstItem="Geg-R9-mCl" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="10" id="R45-5F-zM3"/>
+                <constraint firstItem="rbv-Ja-7au" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="10" id="clg-xU-yHz"/>
+                <constraint firstItem="Geg-R9-mCl" firstAttribute="leading" secondItem="rbv-Ja-7au" secondAttribute="leading" id="jSl-ju-49c"/>
+                <constraint firstItem="Geg-R9-mCl" firstAttribute="top" secondItem="rbv-Ja-7au" secondAttribute="bottom" constant="20" id="kDW-bc-vUV"/>
+                <constraint firstItem="0Cj-I2-VWh" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="nyV-kn-fX0"/>
+            </constraints>
+            <point key="canvasLocation" x="-20" y="20.616113744075829"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="ic_next" width="62" height="62"/>
+        <namedColor name="DarkBlue">
+            <color red="0.18400000035762787" green="0.53299999237060547" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

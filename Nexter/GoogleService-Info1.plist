@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>477890596274-9gctfl0721upovpq3p93f201rldqp36t.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.477890596274-9gctfl0721upovpq3p93f201rldqp36t</string>
+	<key>API_KEY</key>
+	<string>AIzaSyArBIKZ9qZicXtfjW1QLY18L72Wk8AQVxc</string>
+	<key>GCM_SENDER_ID</key>
+	<string>477890596274</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.nextercom</string>
+	<key>PROJECT_ID</key>
+	<string>nexter-e02cb</string>
+	<key>STORAGE_BUCKET</key>
+	<string>nexter-e02cb.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false/>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false/>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true/>
+	<key>IS_GCM_ENABLED</key>
+	<true/>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true/>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:477890596274:ios:af42fcd73594eaa44528ab</string>
+</dict>
+</plist>

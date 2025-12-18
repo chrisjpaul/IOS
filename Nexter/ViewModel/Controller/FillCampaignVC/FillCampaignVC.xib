@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Inter-Bold.ttf">
+            <string>Inter-Bold</string>
+        </array>
+        <array key="Inter-ExtraBold.ttf">
+            <string>Inter-ExtraBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="FillCampaignVC" customModule="Nexter" customModuleProvider="target">
+            <connections>
+                <outlet property="addressTxt" destination="8wh-se-N2r" id="pqn-X5-FZi"/>
+                <outlet property="amountTxt" destination="kXW-zC-P9X" id="6Tt-G9-X2k"/>
+                <outlet property="desTxt" destination="Gw4-Ub-ELQ" id="C2z-eX-gNo"/>
+                <outlet property="docBtnImg" destination="MET-e9-4mM" id="IAX-rB-oDT"/>
+                <outlet property="docImg" destination="1vD-iz-1AK" id="k0V-Tg-dAQ"/>
+                <outlet property="donationTxt" destination="aRL-uU-Y1w" id="NQF-eK-OHp"/>
+                <outlet property="endDateTxt" destination="3VC-uF-y36" id="Byh-WR-emb"/>
+                <outlet property="titleTxt" destination="upY-xr-Mxw" id="Sn8-UW-aca"/>
+                <outlet property="uploadImgTxt" destination="ux1-tv-OQh" id="xVm-Kc-BPN"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vfE-Ip-f71">
+                    <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tmx-jd-Lvo">
+                            <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                            <subviews>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Hsw-r0-awr">
+                                    <rect key="frame" x="15" y="40" width="50" height="50"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="50" id="0uC-Zv-V2r"/>
+                                        <constraint firstAttribute="height" constant="50" id="MCY-sB-Udq"/>
+                                    </constraints>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" image="ic_next"/>
+                                    <connections>
+                                        <action selector="backAction:" destination="-1" eventType="touchUpInside" id="Run-Ls-V22"/>
+                                    </connections>
+                                </button>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fill your detail for Campaign" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dOT-LI-H9B">
+                                    <rect key="frame" x="20" y="95" width="200" height="58.333333333333343"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="200" id="mV8-fg-piX"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" name="Inter-Bold" family="Inter" pointSize="24"/>
+                                    <color key="textColor" name="DarkBlue"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="FaQ-LC-3PW">
+                                    <rect key="frame" x="325" y="60" width="50" height="50"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="50" id="VpG-VP-Nc6"/>
+                                        <constraint firstAttribute="width" constant="50" id="fYU-hg-EhT"/>
+                                    </constraints>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" image="ic_back_next"/>
+                                    <connections>
+                                        <action selector="nextAction:" destination="-1" eventType="touchUpInside" id="Ezq-js-e77"/>
+                                    </connections>
+                                </button>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="6br-aG-ceX" customClass="SGView" customModule="Nexter" customModuleProvider="target">
+                                    <rect key="frame" x="15" y="163.33333333333331" width="360" height="660.66666666666674"/>
+                                    <subviews>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="upY-xr-Mxw" customClass="SkyFloatingLabelTextField" customModule="Nexter" customModuleProvider="target">
+                                            <rect key="frame" x="20" y="20" width="320" height="60"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <color key="tintColor" name="DarkBlue"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="60" id="rr3-vE-g4N"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="textColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="titleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="Title"/>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="selectedTitleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Gw4-Ub-ELQ" customClass="SkyFloatingLabelTextField" customModule="Nexter" customModuleProvider="target">
+                                            <rect key="frame" x="20" y="99.999999999999972" width="320" height="60"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <color key="tintColor" name="DarkBlue"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="60" id="a5W-yS-Z1e"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="textColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="titleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="Description"/>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="selectedTitleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <view userInteractionEnabled="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ux1-tv-OQh" customClass="SkyFloatingLabelTextField" customModule="Nexter" customModuleProvider="target">
+                                            <rect key="frame" x="20" y="179.99999999999997" width="320" height="60"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Vector" translatesAutoresizingMaskIntoConstraints="NO" id="1vD-iz-1AK">
+                                                    <rect key="frame" x="270" y="10" width="40" height="40"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="40" id="8Bl-af-6Hh"/>
+                                                        <constraint firstAttribute="height" constant="40" id="de5-wA-CX3"/>
+                                                    </constraints>
+                                                </imageView>
+                                            </subviews>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <color key="tintColor" name="DarkBlue"/>
+                                            <constraints>
+                                                <constraint firstAttribute="trailing" secondItem="1vD-iz-1AK" secondAttribute="trailing" constant="10" id="Fu4-VU-4wi"/>
+                                                <constraint firstAttribute="height" constant="60" id="Zso-Xl-utW"/>
+                                                <constraint firstItem="1vD-iz-1AK" firstAttribute="centerY" secondItem="ux1-tv-OQh" secondAttribute="centerY" id="cNZ-b3-TPE"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="Upload an Image"/>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="textColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="titleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="selectedTitleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MET-e9-4mM">
+                                            <rect key="frame" x="20" y="179.99999999999997" width="320" height="60"/>
+                                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                            <connections>
+                                                <action selector="imageSelection:" destination="-1" eventType="touchUpInside" id="age-Cu-jHT"/>
+                                            </connections>
+                                        </button>
+                                        <view userInteractionEnabled="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="aRL-uU-Y1w" customClass="SkyFloatingLabelTextField" customModule="Nexter" customModuleProvider="target">
+                                            <rect key="frame" x="20" y="250" width="320" height="60"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <color key="tintColor" name="DarkBlue"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="60" id="UgC-2V-hrx"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="textColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="titleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="Select Option"/>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="selectedTitleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cnC-cT-cRv">
+                                            <rect key="frame" x="20" y="250" width="320" height="60"/>
+                                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                            <connections>
+                                                <action selector="dropSelectionAction:" destination="-1" eventType="touchUpInside" id="Obw-S1-lwh"/>
+                                            </connections>
+                                        </button>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_down" translatesAutoresizingMaskIntoConstraints="NO" id="q5E-tE-Rwz">
+                                            <rect key="frame" x="312" y="268" width="28" height="24"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" constant="28" id="6wY-22-gjT"/>
+                                                <constraint firstAttribute="height" constant="24" id="7Hi-O4-f3i"/>
+                                            </constraints>
+                                        </imageView>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kXW-zC-P9X" customClass="SkyFloatingLabelTextField" customModule="Nexter" customModuleProvider="target">
+                                            <rect key="frame" x="20" y="320" width="320" height="60"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <color key="tintColor" name="DarkBlue"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="60" id="VHo-hj-iXP"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="Amount"/>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="textColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="titleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="selectedTitleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <view userInteractionEnabled="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Gxe-p4-Y9x" customClass="SkyFloatingLabelTextField" customModule="Nexter" customModuleProvider="target">
+                                            <rect key="frame" x="20" y="460" width="170" height="60"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <color key="tintColor" name="DarkBlue"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="60" id="WYK-7I-1d4"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="End Date"/>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="textColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="titleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="selectedTitleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="3VC-uF-y36" customClass="SkyFloatingLabelTextField" customModule="Nexter" customModuleProvider="target">
+                                            <rect key="frame" x="190" y="460" width="150" height="60"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <color key="tintColor" name="DarkBlue"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" constant="150" id="ZQa-vh-7WM"/>
+                                                <constraint firstAttribute="height" constant="60" id="l3b-lw-5ph"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="MM/DD/YEAR"/>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="textColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="titleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="selectedTitleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JiB-nP-bIP" customClass="SGButton" customModule="Nexter" customModuleProvider="target">
+                                            <rect key="frame" x="55" y="540" width="250" height="55"/>
+                                            <color key="backgroundColor" name="greenColor"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" constant="250" id="3Kl-Mn-F4V"/>
+                                                <constraint firstAttribute="height" constant="55" id="t4A-KK-EhR"/>
+                                            </constraints>
+                                            <fontDescription key="fontDescription" name="Inter-ExtraBold" family="Inter" pointSize="24"/>
+                                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                            <state key="normal" title="Save">
+                                                <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            </state>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="number" keyPath="corner_Radius">
+                                                    <real key="value" value="20"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                            <connections>
+                                                <action selector="saveAction:" destination="-1" eventType="touchUpInside" id="3dd-1w-lQK"/>
+                                            </connections>
+                                        </button>
+                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="8wh-se-N2r" customClass="SkyFloatingLabelTextField" customModule="Nexter" customModuleProvider="target">
+                                            <rect key="frame" x="20" y="390" width="320" height="60"/>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <color key="tintColor" name="DarkBlue"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="60" id="DcP-9Q-Qxk"/>
+                                            </constraints>
+                                            <userDefinedRuntimeAttributes>
+                                                <userDefinedRuntimeAttribute type="string" keyPath="placeholder" value="Address"/>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="textColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="placeholderColor">
+                                                    <color key="value" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="titleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                                <userDefinedRuntimeAttribute type="color" keyPath="selectedTitleColor">
+                                                    <color key="value" name="DarkBlue"/>
+                                                </userDefinedRuntimeAttribute>
+                                            </userDefinedRuntimeAttributes>
+                                        </view>
+                                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5St-jA-5KB">
+                                            <rect key="frame" x="20" y="390" width="320" height="60"/>
+                                            <state key="normal" title="Button"/>
+                                            <buttonConfiguration key="configuration" style="plain">
+                                                <attributedString key="attributedTitle"/>
+                                            </buttonConfiguration>
+                                            <connections>
+                                                <action selector="addressSelectionBtn:" destination="-1" eventType="touchUpInside" id="rt5-5y-Hnx"/>
+                                            </connections>
+                                        </button>
+                                    </subviews>
+                                    <color key="backgroundColor" name="LightBlue"/>
+                                    <constraints>
+                                        <constraint firstItem="aRL-uU-Y1w" firstAttribute="leading" secondItem="ux1-tv-OQh" secondAttribute="leading" id="3hJ-Qw-ZQb"/>
+                                        <constraint firstItem="q5E-tE-Rwz" firstAttribute="trailing" secondItem="cnC-cT-cRv" secondAttribute="trailing" id="4cj-CW-WvA"/>
+                                        <constraint firstItem="kXW-zC-P9X" firstAttribute="top" secondItem="aRL-uU-Y1w" secondAttribute="bottom" constant="10" id="BM9-N2-6xq"/>
+                                        <constraint firstItem="q5E-tE-Rwz" firstAttribute="centerY" secondItem="cnC-cT-cRv" secondAttribute="centerY" id="DFR-MR-zyV"/>
+                                        <constraint firstItem="kXW-zC-P9X" firstAttribute="leading" secondItem="aRL-uU-Y1w" secondAttribute="leading" id="DTm-6C-Gtf"/>
+                                        <constraint firstItem="JiB-nP-bIP" firstAttribute="top" secondItem="3VC-uF-y36" secondAttribute="bottom" constant="20" id="Ey8-BL-ob0"/>
+                                        <constraint firstItem="Gxe-p4-Y9x" firstAttribute="top" secondItem="8wh-se-N2r" secondAttribute="bottom" constant="10" id="GFF-fs-9ca"/>
+                                        <constraint firstItem="JiB-nP-bIP" firstAttribute="centerX" secondItem="6br-aG-ceX" secondAttribute="centerX" id="HhG-Fh-qNC"/>
+                                        <constraint firstItem="5St-jA-5KB" firstAttribute="bottom" secondItem="8wh-se-N2r" secondAttribute="bottom" id="JZx-ek-LDP"/>
+                                        <constraint firstItem="MET-e9-4mM" firstAttribute="bottom" secondItem="ux1-tv-OQh" secondAttribute="bottom" id="KDg-vO-bcz"/>
+                                        <constraint firstItem="3VC-uF-y36" firstAttribute="trailing" secondItem="kXW-zC-P9X" secondAttribute="trailing" id="KL6-8Q-YFX"/>
+                                        <constraint firstItem="MET-e9-4mM" firstAttribute="top" secondItem="ux1-tv-OQh" secondAttribute="top" id="KeH-Cu-QEC"/>
+                                        <constraint firstItem="cnC-cT-cRv" firstAttribute="top" secondItem="aRL-uU-Y1w" secondAttribute="top" id="KfP-5c-vxa"/>
+                                        <constraint firstItem="8wh-se-N2r" firstAttribute="leading" secondItem="kXW-zC-P9X" secondAttribute="leading" id="LDM-iF-Mcx"/>
+                                        <constraint firstItem="Gxe-p4-Y9x" firstAttribute="leading" secondItem="kXW-zC-P9X" secondAttribute="leading" id="LTF-IJ-89H"/>
+                                        <constraint firstItem="3VC-uF-y36" firstAttribute="leading" secondItem="Gxe-p4-Y9x" secondAttribute="trailing" id="LzN-id-8p4"/>
+                                        <constraint firstItem="upY-xr-Mxw" firstAttribute="top" secondItem="6br-aG-ceX" secondAttribute="top" constant="20" id="Mny-aq-n7z"/>
+                                        <constraint firstItem="aRL-uU-Y1w" firstAttribute="top" secondItem="ux1-tv-OQh" secondAttribute="bottom" constant="10" id="ON7-cx-M4c"/>
+                                        <constraint firstItem="MET-e9-4mM" firstAttribute="trailing" secondItem="ux1-tv-OQh" secondAttribute="trailing" id="RDh-bl-cWO"/>
+                                        <constraint firstItem="cnC-cT-cRv" firstAttribute="leading" secondItem="aRL-uU-Y1w" secondAttribute="leading" id="TVP-qQ-bw0"/>
+                                        <constraint firstItem="Gw4-Ub-ELQ" firstAttribute="leading" secondItem="upY-xr-Mxw" secondAttribute="leading" id="VEc-9q-VE8"/>
+                                        <constraint firstAttribute="trailing" secondItem="upY-xr-Mxw" secondAttribute="trailing" constant="20" id="XyP-bh-QS3"/>
+                                        <constraint firstItem="ux1-tv-OQh" firstAttribute="trailing" secondItem="Gw4-Ub-ELQ" secondAttribute="trailing" id="YVe-9X-ywr"/>
+                                        <constraint firstItem="cnC-cT-cRv" firstAttribute="trailing" secondItem="aRL-uU-Y1w" secondAttribute="trailing" id="YZL-yq-wVh"/>
+                                        <constraint firstItem="upY-xr-Mxw" firstAttribute="leading" secondItem="6br-aG-ceX" secondAttribute="leading" constant="20" id="ZZo-uU-lZv"/>
+                                        <constraint firstItem="5St-jA-5KB" firstAttribute="leading" secondItem="8wh-se-N2r" secondAttribute="leading" id="aq6-Nv-ubp"/>
+                                        <constraint firstItem="5St-jA-5KB" firstAttribute="top" secondItem="8wh-se-N2r" secondAttribute="top" id="cRV-im-k7J"/>
+                                        <constraint firstItem="cnC-cT-cRv" firstAttribute="bottom" secondItem="aRL-uU-Y1w" secondAttribute="bottom" id="dDz-9y-vIc"/>
+                                        <constraint firstItem="kXW-zC-P9X" firstAttribute="trailing" secondItem="aRL-uU-Y1w" secondAttribute="trailing" id="gVo-2D-vsM"/>
+                                        <constraint firstItem="aRL-uU-Y1w" firstAttribute="trailing" secondItem="ux1-tv-OQh" secondAttribute="trailing" id="kLk-uJ-m9f"/>
+                                        <constraint firstItem="JiB-nP-bIP" firstAttribute="top" secondItem="Gxe-p4-Y9x" secondAttribute="bottom" constant="20" id="kNC-gQ-7IQ"/>
+                                        <constraint firstItem="Gw4-Ub-ELQ" firstAttribute="top" secondItem="upY-xr-Mxw" secondAttribute="bottom" constant="20" id="nAk-9g-jYE"/>
+                                        <constraint firstItem="Gw4-Ub-ELQ" firstAttribute="trailing" secondItem="upY-xr-Mxw" secondAttribute="trailing" id="pLQ-IL-5LY"/>
+                                        <constraint firstItem="MET-e9-4mM" firstAttribute="leading" secondItem="ux1-tv-OQh" secondAttribute="leading" id="r39-X9-ppG"/>
+                                        <constraint firstItem="8wh-se-N2r" firstAttribute="trailing" secondItem="kXW-zC-P9X" secondAttribute="trailing" id="rdU-Qt-OLu"/>
+                                        <constraint firstItem="ux1-tv-OQh" firstAttribute="leading" secondItem="Gw4-Ub-ELQ" secondAttribute="leading" id="sV2-hl-Bv0"/>
+                                        <constraint firstItem="ux1-tv-OQh" firstAttribute="top" secondItem="Gw4-Ub-ELQ" secondAttribute="bottom" constant="20" id="txs-ZO-yz6"/>
+                                        <constraint firstItem="3VC-uF-y36" firstAttribute="top" secondItem="Gxe-p4-Y9x" secondAttribute="top" id="vyZ-lu-6N2"/>
+                                        <constraint firstItem="8wh-se-N2r" firstAttribute="top" secondItem="kXW-zC-P9X" secondAttribute="bottom" constant="10" id="xpn-tS-x7l"/>
+                                        <constraint firstItem="5St-jA-5KB" firstAttribute="trailing" secondItem="8wh-se-N2r" secondAttribute="trailing" id="zdf-we-H9G"/>
+                                    </constraints>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                            <real key="value" value="10"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstAttribute="trailing" secondItem="6br-aG-ceX" secondAttribute="trailing" constant="15" id="2c6-Mv-uQg"/>
+                                <constraint firstItem="6br-aG-ceX" firstAttribute="leading" secondItem="tmx-jd-Lvo" secondAttribute="leading" constant="15" id="D1i-Ej-7Uu"/>
+                                <constraint firstItem="6br-aG-ceX" firstAttribute="top" secondItem="dOT-LI-H9B" secondAttribute="bottom" constant="10" id="FH4-vl-46a"/>
+                                <constraint firstItem="Hsw-r0-awr" firstAttribute="top" secondItem="tmx-jd-Lvo" secondAttribute="top" constant="40" id="ISn-hS-i5Z"/>
+                                <constraint firstAttribute="bottom" secondItem="6br-aG-ceX" secondAttribute="bottom" constant="20" id="IWJ-L6-k4A"/>
+                                <constraint firstItem="dOT-LI-H9B" firstAttribute="leading" secondItem="tmx-jd-Lvo" secondAttribute="leading" constant="20" id="Upn-Jb-py8"/>
+                                <constraint firstItem="FaQ-LC-3PW" firstAttribute="top" secondItem="tmx-jd-Lvo" secondAttribute="top" constant="60" id="jLQ-lq-XJ0"/>
+                                <constraint firstAttribute="trailing" secondItem="FaQ-LC-3PW" secondAttribute="trailing" constant="15" id="oPD-7q-QPq"/>
+                                <constraint firstItem="dOT-LI-H9B" firstAttribute="top" secondItem="Hsw-r0-awr" secondAttribute="bottom" constant="5" id="paF-XV-ZBR"/>
+                                <constraint firstItem="Hsw-r0-awr" firstAttribute="leading" secondItem="tmx-jd-Lvo" secondAttribute="leading" constant="15" id="wfi-Op-11B"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="tmx-jd-Lvo" firstAttribute="bottom" secondItem="vfE-Ip-f71" secondAttribute="bottom" id="6ep-wY-u88"/>
+                        <constraint firstItem="tmx-jd-Lvo" firstAttribute="centerX" secondItem="vfE-Ip-f71" secondAttribute="centerX" id="Dg3-cn-J9N"/>
+                        <constraint firstItem="tmx-jd-Lvo" firstAttribute="leading" secondItem="vfE-Ip-f71" secondAttribute="leading" id="LBm-cB-32D"/>
+                        <constraint firstAttribute="bottom" secondItem="tmx-jd-Lvo" secondAttribute="bottom" id="MNW-J2-vY7"/>
+                        <constraint firstAttribute="trailing" secondItem="tmx-jd-Lvo" secondAttribute="trailing" id="aDe-eC-aHr"/>
+                        <constraint firstItem="tmx-jd-Lvo" firstAttribute="height" secondItem="vfE-Ip-f71" secondAttribute="height" priority="500" id="fcU-E6-BE7"/>
+                        <constraint firstItem="tmx-jd-Lvo" firstAttribute="top" secondItem="vfE-Ip-f71" secondAttribute="top" id="k8F-U5-kKC"/>
+                        <constraint firstAttribute="trailing" secondItem="tmx-jd-Lvo" secondAttribute="trailing" id="o5U-Zf-Kg3"/>
+                    </constraints>
+                </scrollView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="vfE-Ip-f71" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="2iY-lZ-ha9"/>
+                <constraint firstItem="vfE-Ip-f71" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="AbS-wp-pD5"/>
+                <constraint firstItem="vfE-Ip-f71" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="AjK-fD-6zs"/>
+                <constraint firstItem="vfE-Ip-f71" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="NxZ-k7-ok0"/>
+                <constraint firstAttribute="bottom" secondItem="vfE-Ip-f71" secondAttribute="bottom" id="UC7-3A-8Qn"/>
+            </constraints>
+            <point key="canvasLocation" x="-38.46153846153846" y="20.616113744075829"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="JiB-nP-bIP">
+            <size key="intrinsicContentSize" width="58" height="42"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="Vector" width="20.333333969116211" height="20.333333969116211"/>
+        <image name="ic_back_next" width="28" height="27"/>
+        <image name="ic_down" width="16.333333969116211" height="14.333333015441895"/>
+        <image name="ic_next" width="62" height="62"/>
+        <namedColor name="DarkBlue">
+            <color red="0.17647058823529413" green="0.52549019607843139" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="LightBlue">
+            <color red="0.91399997472763062" green="0.93699997663497925" blue="0.97600001096725464" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="greenColor">
+            <color red="0.32899999618530273" green="0.71799999475479126" blue="0.70599997043609619" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21225" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21207"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="StripeController" customModule="Nexter" customModuleProvider="target">
+            <connections>
+                <outlet property="activityIndicator" destination="adN-dz-x6B" id="3Sg-Q5-E6N"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+                <outlet property="webView" destination="54n-r5-Ujj" id="xuU-F8-yKV"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JKB-PQ-9La">
+                    <rect key="frame" x="20" y="47" width="60" height="60"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="60" id="ds4-yG-Qda"/>
+                        <constraint firstAttribute="height" constant="60" id="o7n-ft-CAX"/>
+                    </constraints>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" image="ic_next"/>
+                    <connections>
+                        <action selector="backAction:" destination="-1" eventType="touchUpInside" id="bPD-9Z-hxL"/>
+                    </connections>
+                </button>
+                <wkWebView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="54n-r5-Ujj">
+                    <rect key="frame" x="0.0" y="107" width="390" height="703"/>
+                    <color key="backgroundColor" red="0.36078431370000003" green="0.38823529410000002" blue="0.4039215686" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <wkWebViewConfiguration key="configuration">
+                        <audiovisualMediaTypes key="mediaTypesRequiringUserActionForPlayback" none="YES"/>
+                        <wkPreferences key="preferences"/>
+                    </wkWebViewConfiguration>
+                </wkWebView>
+                <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="gray" translatesAutoresizingMaskIntoConstraints="NO" id="adN-dz-x6B">
+                    <rect key="frame" x="185" y="418.66666666666669" width="20" height="20"/>
+                </activityIndicatorView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="JKB-PQ-9La" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="Bs6-x6-0DQ"/>
+                <constraint firstItem="adN-dz-x6B" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="CSZ-2S-NED"/>
+                <constraint firstItem="JKB-PQ-9La" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="Kfv-uQ-WD9"/>
+                <constraint firstItem="adN-dz-x6B" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="LZU-1f-NLo"/>
+                <constraint firstItem="54n-r5-Ujj" firstAttribute="top" secondItem="JKB-PQ-9La" secondAttribute="bottom" id="bqW-Bl-sSu"/>
+                <constraint firstItem="54n-r5-Ujj" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="e6w-Jd-Pyd"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="54n-r5-Ujj" secondAttribute="bottom" id="nwh-Rh-y0e"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="54n-r5-Ujj" secondAttribute="trailing" id="u9R-Qd-YZR"/>
+            </constraints>
+            <point key="canvasLocation" x="47.692307692307693" y="20.616113744075829"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="ic_next" width="62" height="62"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

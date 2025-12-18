@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "73017D31-68BE-440B-8AD9-CE97B528C182"
+   type = "0"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.ExceptionBreakpoint">
+         <BreakpointContent
+            uuid = "ECC7E9B4-496B-4654-B735-4F21EEB4F42A"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            breakpointStackSelectionBehavior = "1"
+            scope = "1"
+            stopOnStyle = "0">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "E807E397-42B9-496A-906E-9AC2132B4680"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/Controller/AddStoryPopupVC/AddStoryPopupVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "61"
+            endingLineNumber = "61"
+            landmarkName = "uploadStory(para:token:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "E807E397-42B9-496A-906E-9AC2132B4680 - 6e09ef6af948c69a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Any&gt;) -&gt; () in Nexter.AddStoryPopupVC.uploadStory(para: Swift.Dictionary&lt;Swift.String, Any&gt;, token: Swift.Optional&lt;Swift.String&gt;) -&gt; ()"
+                  moduleName = "Nexter"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/shailendrayadav/Documents/Pawan/Nexter/Nexter/ViewModel/Controller/AddStoryPopupVC/AddStoryPopupVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "61"
+                  endingLineNumber = "61"
+                  offsetFromSymbolStart = "6692">
+               </Location>
+               <Location
+                  uuid = "E807E397-42B9-496A-906E-9AC2132B4680 - 3e3d7b1a998bd0a4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (__C.UIAlertAction) -&gt; () in closure #1 (Swift.Optional&lt;Any&gt;) -&gt; () in Nexter.AddStoryPopupVC.uploadStory(para: Swift.Dictionary&lt;Swift.String, Any&gt;, token: Swift.Optional&lt;Swift.String&gt;) -&gt; ()"
+                  moduleName = "Nexter"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/shailendrayadav/Documents/Pawan/Nexter/Nexter/ViewModel/Controller/AddStoryPopupVC/AddStoryPopupVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "62"
+                  endingLineNumber = "62"
+                  offsetFromSymbolStart = "44">
+               </Location>
+               <Location
+                  uuid = "E807E397-42B9-496A-906E-9AC2132B4680 - 6e09ef6af948c69a"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 (Swift.Optional&lt;Any&gt;) -&gt; () in Nexter.AddStoryPopupVC.uploadStory(para: Swift.Dictionary&lt;Swift.String, Any&gt;, token: Swift.Optional&lt;Swift.String&gt;) -&gt; ()"
+                  moduleName = "Nexter"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/shailendrayadav/Documents/Pawan/Nexter/Nexter/ViewModel/Controller/AddStoryPopupVC/AddStoryPopupVC.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "61"
+                  endingLineNumber = "61"
+                  offsetFromSymbolStart = "6740">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "3A3692F4-3B42-4C8C-A7F3-A74CD651ABED"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/Service/APIManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "135"
+            endingLineNumber = "135"
+            landmarkName = "registerApiMethod(parameters:ApiUrl:isLogin:completionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "2BCFED49-A0B6-4A75-8393-951E10E17A41"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/Service/APIManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "140"
+            endingLineNumber = "140"
+            landmarkName = "registerApiMethod(parameters:ApiUrl:isLogin:completionHandler:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "309127C8-2E87-4D98-AD16-52E76D91EF2C"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/Controller/FillCampaignVC/FillCampaignVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "207"
+            endingLineNumber = "207"
+            landmarkName = "addCampaignMethod(para:token:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9B24BFC1-7769-48ED-8D54-EFA2BB702C22"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/Controller/FillCampaignVC/FillCampaignVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "211"
+            endingLineNumber = "211"
+            landmarkName = "addCampaignMethod(para:token:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "D7ADB538-F4F9-4A43-B4F3-59845319F1C7"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/SingletonClass/FloatingTextField.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "231"
+            endingLineNumber = "231"
+            landmarkName = "placeHolderSetup()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "475D0F13-CAC0-4709-9771-448FADA13128"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/Service/APIManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "326"
+            endingLineNumber = "326"
+            landmarkName = "getCompaignAPIMethod(parameters:ApiUrl:token:isload:completionHandler:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "475D0F13-CAC0-4709-9771-448FADA13128 - 4d1eb6c20f86bc69"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Sendable (Swift.Optional&lt;Foundation.Data&gt;, Swift.Optional&lt;__C.NSURLResponse&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in Nexter.APIManager.getCompaignAPIMethod(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, ApiUrl: Swift.Optional&lt;Swift.String&gt;, token: Swift.Optional&lt;Swift.String&gt;, isload: Swift.Optional&lt;Swift.Bool&gt;, completionHandler: (Swift.Optional&lt;Any&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "Nexter"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/shailendrayadav/Documents/Pawan/Nexter/Nexter/ViewModel/Service/APIManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "326"
+                  endingLineNumber = "326"
+                  offsetFromSymbolStart = "3940">
+               </Location>
+               <Location
+                  uuid = "475D0F13-CAC0-4709-9771-448FADA13128 - e59584c06f8eab40"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Swift.MainActor () -&gt; () in closure #1 @Sendable (Swift.Optional&lt;Foundation.Data&gt;, Swift.Optional&lt;__C.NSURLResponse&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in Nexter.APIManager.getCompaignAPIMethod(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, ApiUrl: Swift.Optional&lt;Swift.String&gt;, token: Swift.Optional&lt;Swift.String&gt;, isload: Swift.Optional&lt;Swift.Bool&gt;, completionHandler: (Swift.Optional&lt;Any&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "Nexter"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/shailendrayadav/Documents/Pawan/Nexter/Nexter/ViewModel/Service/APIManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "327"
+                  endingLineNumber = "327"
+                  offsetFromSymbolStart = "20">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "16A3D4D0-12B4-4BC0-8C78-B082AF3E1F5F"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/Service/APIManager.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "331"
+            endingLineNumber = "331"
+            landmarkName = "getCompaignAPIMethod(parameters:ApiUrl:token:isload:completionHandler:)"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "16A3D4D0-12B4-4BC0-8C78-B082AF3E1F5F - e08247358579aad4"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "Nexter.APIManager.getCompaignAPIMethod(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, ApiUrl: Swift.Optional&lt;Swift.String&gt;, token: Swift.Optional&lt;Swift.String&gt;, isload: Swift.Optional&lt;Swift.Bool&gt;, completionHandler: (Swift.Optional&lt;Any&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "Nexter"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/shailendrayadav/Documents/Pawan/Nexter/Nexter/ViewModel/Service/APIManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "333"
+                  endingLineNumber = "333"
+                  offsetFromSymbolStart = "2232">
+               </Location>
+               <Location
+                  uuid = "16A3D4D0-12B4-4BC0-8C78-B082AF3E1F5F - 4d1eb6c20f86bd40"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Sendable (Swift.Optional&lt;Foundation.Data&gt;, Swift.Optional&lt;__C.NSURLResponse&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in Nexter.APIManager.getCompaignAPIMethod(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, ApiUrl: Swift.Optional&lt;Swift.String&gt;, token: Swift.Optional&lt;Swift.String&gt;, isload: Swift.Optional&lt;Swift.Bool&gt;, completionHandler: (Swift.Optional&lt;Any&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "Nexter"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/shailendrayadav/Documents/Pawan/Nexter/Nexter/ViewModel/Service/APIManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "333"
+                  endingLineNumber = "333"
+                  offsetFromSymbolStart = "4988">
+               </Location>
+               <Location
+                  uuid = "16A3D4D0-12B4-4BC0-8C78-B082AF3E1F5F - 4d1eb6c20f86bd82"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "closure #1 @Sendable (Swift.Optional&lt;Foundation.Data&gt;, Swift.Optional&lt;__C.NSURLResponse&gt;, Swift.Optional&lt;Swift.Error&gt;) -&gt; () in Nexter.APIManager.getCompaignAPIMethod(parameters: Swift.Dictionary&lt;Swift.String, Any&gt;, ApiUrl: Swift.Optional&lt;Swift.String&gt;, token: Swift.Optional&lt;Swift.String&gt;, isload: Swift.Optional&lt;Swift.Bool&gt;, completionHandler: (Swift.Optional&lt;Any&gt;) -&gt; ()) -&gt; ()"
+                  moduleName = "Nexter"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/shailendrayadav/Documents/Pawan/Nexter/Nexter/ViewModel/Service/APIManager.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "331"
+                  endingLineNumber = "331"
+                  offsetFromSymbolStart = "5132">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "51D8DBBB-7F7A-4A03-B15A-55BF1E25B40D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/Controller/VeryFyPassword/VerifyPasswordVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "154"
+            endingLineNumber = "154"
+            landmarkName = "verifyOtp(para:resend:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "AD5655B4-67CD-428A-9CD5-9A4B5AD3EBF2"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "Nexter/ViewModel/Controller/VeryFyPassword/VerifyPasswordVC.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "150"
+            endingLineNumber = "150"
+            landmarkName = "verifyOtp(para:resend:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
